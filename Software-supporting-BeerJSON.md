@@ -31,6 +31,7 @@ This is an incomplete list of software that can read and write the BeerJSON form
 | ------------- | ------------- |
 | [bjcp-json](https://github.com/beerjson/bjcp-json) | BJCP style guidelines expressed in BeerJSON |
 | [BeerProto](https://github.com/beerproto/beerproto) | A separate format covering the same ground in Protocol Buffers, with generated Go, Python, Dart and ECMAScript bindings |
+| [dotBeer](https://www.dotbeer.org/) | The internal file format used by Brewtarget and Brewken.  Draws inspiration from BeerJSON. |
 
 ## Checked, no BeerJSON support found
 
